@@ -1,4 +1,0 @@
-'wlflefcjek'
-"ljwbdljdljw"
-
-u fuck 
